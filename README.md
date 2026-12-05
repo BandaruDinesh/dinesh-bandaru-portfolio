@@ -6,7 +6,7 @@
 
 ## Live portfolio
 
-Visit the live website: **[bandarudinesh.github.io](https://bandarudinesh.github.io)**
+Visit the live website: **[dinesh-bandaru-portfolio](https://bandarudinesh.github.io/dinesh-bandaru-portfolio/)**
 
 ## Overview
 
